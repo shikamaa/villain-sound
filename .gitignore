@@ -1,0 +1,5 @@
+.env
+*/__pycache__
+auth/__pycache__
+back/alembic/versions
+*.pyc

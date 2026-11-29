@@ -1,0 +1,11 @@
+asyncpg==0.32.0
+boto3==1.44.12
+pyjwt==2.15.1
+redis==8.2.0
+fastapi==0.165.0
+sqlalchemy==2.1.9
+uvicorn==0.54.0
+python-multipart==0.0.34
+python-dotenv==1.2.4
+alembic==1.20.1
+greenlet==3.5.6
